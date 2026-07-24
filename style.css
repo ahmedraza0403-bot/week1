@@ -1,0 +1,1408 @@
+/* ================================
+   GLOBAL RESET
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    line-height: 1.6;
+
+    background: #0B0B0B;
+
+    color: #FFFFFF;
+
+}
+
+
+/* ================================
+   HEADER
+================================ */
+
+
+.header {
+
+    background: #111111;
+
+    color: white;
+
+    padding: 25px;
+
+    text-align: center;
+
+    border-bottom: 1px solid #FF1E1E;
+
+}
+
+
+.header h1 {
+
+    font-size: 32px;
+
+    letter-spacing: 1px;
+
+    color: #FF1E1E;
+
+}
+
+
+
+/* ================================
+   NAVBAR
+================================ */
+
+
+.nav-bar {
+
+    background: rgba(15,15,15,0.95);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+}
+
+
+.nav-bar ul {
+
+    list-style: none;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 35px;
+
+    padding: 18px;
+
+}
+
+
+
+.nav-bar a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 18px;
+
+    transition: 0.3s;
+
+}
+
+
+
+.nav-bar a:hover {
+
+    color: #FF1E1E;
+
+}
+
+
+/* ================================
+   HERO SECTION
+================================ */
+
+
+.hero {
+
+    min-height: 90vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 40px;
+
+
+    background:
+
+    linear-gradient(
+        rgba(0,0,0,0.7),
+        rgba(0,0,0,0.7)
+    ),
+
+    radial-gradient(
+        circle,
+        #B30000,
+        #0B0B0B 60%
+    );
+
+}
+
+
+
+.hero-content {
+
+    max-width: 800px;
+
+}
+
+
+
+.hero h2 {
+
+    font-size: 55px;
+
+    margin-bottom: 20px;
+
+    color: white;
+
+}
+
+
+
+.hero p {
+
+    font-size: 20px;
+
+    color: #A1A1AA;
+
+    margin-bottom: 35px;
+
+}
+
+
+
+/* ================================
+   HERO BUTTONS
+================================ */
+
+
+.hero-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+}
+
+
+
+.btn-primary,
+.btn-secondary {
+
+
+    padding: 14px 35px;
+
+    border-radius: 30px;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+
+.btn-primary {
+
+    background: #FF1E1E;
+
+    color: white;
+
+    border: none;
+
+}
+
+
+
+.btn-primary:hover {
+
+    background: #B30000;
+
+    transform: translateY(-3px);
+
+}
+
+
+
+.btn-secondary {
+
+
+    background: transparent;
+
+    color: white;
+
+    border: 2px solid #FF1E1E;
+
+
+}
+
+
+
+.btn-secondary:hover {
+
+    background: #FF1E1E;
+
+    transform: translateY(-3px);
+
+}
+/* ================================
+   COMMON SECTION STYLE
+================================ */
+
+
+section {
+
+    padding: 80px 8%;
+
+}
+
+
+
+section > h2 {
+
+    text-align: center;
+
+    font-size: 38px;
+
+    margin-bottom: 50px;
+
+    color: #FF1E1E;
+
+}
+
+
+
+/* ================================
+   FEATURES SECTION
+================================ */
+
+
+#features {
+
+    background: #0B0B0B;
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 30px;
+
+}
+
+
+
+#features h2 {
+
+    grid-column: 1 / -1;
+
+}
+
+
+
+.feature-card {
+
+
+    background: #151515;
+
+    padding: 35px;
+
+    border-radius: 15px;
+
+    border: 1px solid #262626;
+
+    text-align: center;
+
+    transition: 0.3s;
+
+}
+
+
+
+.feature-card:hover {
+
+
+    transform: translateY(-10px);
+
+    border-color: #FF1E1E;
+
+    box-shadow: 0 0 25px rgba(255,30,30,0.3);
+
+}
+
+
+
+.feature-card h3 {
+
+    color: white;
+
+    font-size: 25px;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+.feature-card p {
+
+    color: #A1A1AA;
+
+}
+
+
+
+
+
+/* ================================
+   SERVICES SECTION
+================================ */
+
+
+#services {
+
+
+    background: #111111;
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 30px;
+
+}
+
+
+
+#services h2 {
+
+    grid-column: 1/-1;
+
+}
+
+
+
+.service-card {
+
+
+    background:#151515;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    border:1px solid #262626;
+
+    transition:0.3s;
+
+}
+
+
+
+.service-card:hover {
+
+
+    transform:translateY(-10px);
+
+    border-color:#FF1E1E;
+
+    box-shadow:0 0 25px rgba(255,30,30,0.3);
+
+}
+
+
+
+.service-card h3 {
+
+    color:#FF1E1E;
+
+    margin-bottom:15px;
+
+}
+
+
+.service-card p {
+
+    color:#A1A1AA;
+
+}
+
+
+
+
+
+/* ================================
+   STATISTICS SECTION
+================================ */
+
+
+#stats {
+
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+    background:#0B0B0B;
+
+}
+
+
+
+#stats h2 {
+
+    grid-column:1/-1;
+
+}
+
+
+
+
+.stat-card {
+
+
+    background:#151515;
+
+    padding:40px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    border:1px solid #262626;
+
+}
+
+
+
+.stat-card h3 {
+
+
+    font-size:45px;
+
+    color:#FF1E1E;
+
+}
+
+
+
+.stat-card p {
+
+
+    color:#A1A1AA;
+
+    font-size:18px;
+
+}
+
+
+
+
+
+/* ================================
+   TESTIMONIAL SECTION
+================================ */
+
+
+#testimonials {
+
+
+    background:#111111;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:30px;
+
+}
+
+
+
+#testimonials h2 {
+
+    grid-column:1/-1;
+
+}
+
+
+
+
+.testimonial-card {
+
+
+    background:#151515;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    border-left:5px solid #FF1E1E;
+
+    transition:0.3s;
+
+}
+
+
+
+.testimonial-card:hover {
+
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.testimonial-card p {
+
+
+    color:#A1A1AA;
+
+    font-size:18px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.testimonial-card h3 {
+
+
+    color:white;
+
+}
+/* ================================
+   ABOUT PAGE
+================================ */
+
+
+.about-container {
+
+    background:#0B0B0B;
+
+}
+
+
+
+.about-hero,
+.mission-section {
+
+
+    background:#151515;
+
+    padding:50px;
+
+    margin-bottom:30px;
+
+    border-radius:15px;
+
+    border:1px solid #262626;
+
+}
+
+
+
+.about-hero h2,
+.mission-section h2,
+.team-section h2 {
+
+
+    color:#FF1E1E;
+
+    margin-bottom:20px;
+
+    font-size:32px;
+
+}
+
+
+
+.about-hero p,
+.mission-section p {
+
+
+    color:#A1A1AA;
+
+    font-size:18px;
+
+}
+
+
+
+
+
+/* ================================
+   TEAM SECTION
+================================ */
+
+
+.team-section {
+
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:30px;
+
+}
+
+
+
+.team-section h2 {
+
+
+    grid-column:1/-1;
+
+}
+
+
+
+.team-card {
+
+
+    background:#151515;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    border:1px solid #262626;
+
+    transition:0.3s;
+
+}
+
+
+
+.team-card:hover {
+
+
+    transform:translateY(-10px);
+
+    border-color:#FF1E1E;
+
+    box-shadow:0 0 25px rgba(255,30,30,0.3);
+
+}
+
+
+
+.team-card h3 {
+
+
+    color:white;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.team-card p {
+
+
+    color:#A1A1AA;
+
+}
+
+
+
+
+
+/* ================================
+   DASHBOARD PAGE
+================================ */
+
+
+.dashboard-container {
+
+
+    min-height:80vh;
+
+    display:flex;
+
+    gap:30px;
+
+    padding:50px 8%;
+
+    background:#0B0B0B;
+
+}
+
+
+
+
+.sidebar {
+
+
+    width:250px;
+
+    background:#151515;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    border:1px solid #262626;
+
+}
+
+
+
+
+.sidebar h2 {
+
+
+    color:#FF1E1E;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.sidebar ul {
+
+
+    list-style:none;
+
+}
+
+
+
+.sidebar li {
+
+
+    padding:15px;
+
+    color:white;
+
+    border-bottom:1px solid #333;
+
+    cursor:pointer;
+
+}
+
+
+
+.sidebar li:hover {
+
+
+    color:#FF1E1E;
+
+}
+
+
+
+
+
+.dashboard-content {
+
+
+    flex:1;
+
+}
+
+
+
+.dashboard-content > h2 {
+
+
+    color:#FF1E1E;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+
+.dashboard-card {
+
+
+    display:inline-block;
+
+    width:30%;
+
+    margin-right:20px;
+
+    background:#151515;
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    border:1px solid #262626;
+
+    transition:0.3s;
+
+}
+
+
+
+.dashboard-card:hover {
+
+
+    transform:translateY(-8px);
+
+    border-color:#FF1E1E;
+
+}
+
+
+
+
+.dashboard-card h3 {
+
+
+    color:white;
+
+}
+
+
+
+.dashboard-card p {
+
+
+    font-size:35px;
+
+    color:#FF1E1E;
+
+    margin-top:15px;
+
+}
+
+
+
+
+
+.recent-activity {
+
+
+    margin-top:40px;
+
+    background:#151515;
+
+    padding:30px;
+
+    border-radius:15px;
+
+}
+
+
+
+.recent-activity h2 {
+
+
+    color:#FF1E1E;
+
+}
+
+
+
+.recent-activity li {
+
+
+    color:#A1A1AA;
+
+    margin:10px;
+
+}
+
+
+
+
+
+/* ================================
+   CONTACT PAGE
+================================ */
+
+
+
+.contact-container {
+
+
+    background:#0B0B0B;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:40px;
+
+}
+
+
+
+
+
+.contact-info,
+.contact-box {
+
+
+    background:#151515;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    border:1px solid #262626;
+
+}
+
+
+
+.contact-info h2,
+.contact-box h2 {
+
+
+    color:#FF1E1E;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.contact-info p {
+
+
+    color:#A1A1AA;
+
+    margin:15px 0;
+
+}
+
+
+
+
+
+.contact-form label {
+
+
+    color:white;
+
+}
+
+
+
+.contact-form input,
+.contact-form textarea {
+
+
+    width:100%;
+
+    padding:15px;
+
+    margin-top:8px;
+
+    background:#0B0B0B;
+
+    border:1px solid #333;
+
+    color:white;
+
+    border-radius:8px;
+
+}
+
+
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+
+
+    outline:none;
+
+    border-color:#FF1E1E;
+
+}
+
+
+
+
+
+.contact-form button {
+
+
+    padding:15px 35px;
+
+    background:#FF1E1E;
+
+    color:white;
+
+    border:none;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+}
+
+
+
+.contact-form button:hover {
+
+
+    background:#B30000;
+
+}
+
+
+
+
+
+/* ================================
+   FOOTER
+================================ */
+
+
+.footer {
+
+
+    background:#111111;
+
+    color:#A1A1AA;
+
+    text-align:center;
+
+    padding:25px;
+
+    border-top:1px solid #FF1E1E;
+
+}
+/* ================================
+   ANIMATIONS
+================================ */
+
+
+.hero-content {
+
+    animation: fadeUp 1s ease;
+
+}
+
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+
+    to {
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+
+/* Tablets */
+
+@media(max-width:900px){
+
+
+
+    .nav-bar ul {
+
+
+        flex-direction:column;
+
+        gap:15px;
+
+
+    }
+
+
+
+
+    .hero h2 {
+
+
+        font-size:40px;
+
+
+    }
+
+
+
+    #features,
+    #services,
+    #stats {
+
+
+        grid-template-columns:1fr 1fr;
+
+
+    }
+
+
+
+    #testimonials {
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+    .team-section {
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+    .contact-container {
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+    .dashboard-container {
+
+
+        flex-direction:column;
+
+
+    }
+
+
+
+    .sidebar {
+
+
+        width:100%;
+
+
+    }
+
+
+
+    .dashboard-card {
+
+
+        width:45%;
+
+
+        margin-bottom:20px;
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* Mobile Devices */
+
+
+@media(max-width:600px){
+
+
+
+    .header h1 {
+
+
+        font-size:24px;
+
+
+    }
+
+
+
+    .nav-bar ul {
+
+
+        padding:15px;
+
+
+    }
+
+
+
+    .nav-bar a {
+
+
+        font-size:16px;
+
+
+    }
+
+
+
+    .hero {
+
+
+        min-height:70vh;
+
+
+        padding:20px;
+
+
+    }
+
+
+
+
+    .hero h2 {
+
+
+        font-size:32px;
+
+
+    }
+
+
+
+    .hero p {
+
+
+        font-size:16px;
+
+
+    }
+
+
+
+    .hero-buttons {
+
+
+        flex-direction:column;
+
+
+    }
+
+
+
+    .btn-primary,
+    .btn-secondary {
+
+
+        width:100%;
+
+
+    }
+
+
+
+    section {
+
+
+        padding:50px 5%;
+
+
+    }
+
+
+
+
+    #features,
+    #services,
+    #stats {
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+
+    .feature-card,
+    .service-card,
+    .stat-card,
+    .testimonial-card {
+
+
+        padding:25px;
+
+
+    }
+
+
+
+
+
+    .dashboard-card {
+
+
+        width:100%;
+
+
+        margin-right:0;
+
+
+    }
+
+
+
+    .contact-info,
+    .contact-box {
+
+
+        padding:25px;
+
+
+    }
+
+
+
+}
